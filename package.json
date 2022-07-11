@@ -3,9 +3,9 @@
   "private": true,
   "proxy": "https://app.ihelp.finance",
   "scripts": {
-    "dev": "next dev -p 3001",
-    "build": "next build",
-    "start": "next start -p 8005",
+    "dev": "node init && next dev -p 3001",
+    "build": "node init && next build",
+    "start": "node init && next start -p 8005",
     "lint": "next lint"
   },
   "dependencies": {
